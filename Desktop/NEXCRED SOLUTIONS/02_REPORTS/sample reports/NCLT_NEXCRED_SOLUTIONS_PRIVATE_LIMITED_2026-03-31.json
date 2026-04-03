@@ -1,0 +1,21 @@
+{
+    "company_name": "NEXCRED SOLUTIONS PRIVATE LIMITED",
+    "nclt_check_date": "2026-03-31",
+    "checked_by": "Nexcred Solutions",
+    "directors": [
+        {
+            "director": "PIYUSHKUMAR VASANTLAL SHAH",
+            "nclt_cases": 0,
+            "critical_sections": [],
+            "nclt_risk": "LOW",
+            "details": []
+        },
+        {
+            "director": "JAINAM PIYUSHKUMAR SHAH",
+            "nclt_cases": 0,
+            "critical_sections": [],
+            "nclt_risk": "LOW",
+            "details": []
+        }
+    ]
+}

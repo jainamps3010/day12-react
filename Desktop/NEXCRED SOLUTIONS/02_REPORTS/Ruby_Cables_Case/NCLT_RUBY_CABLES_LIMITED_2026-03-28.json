@@ -1,0 +1,21 @@
+{
+    "company_name": "RUBY CABLES LIMITED",
+    "nclt_check_date": "2026-03-28",
+    "checked_by": "Nexcred Solutions",
+    "directors": [
+        {
+            "director": "ASHOK KUMAR KRISHAN SINGH GAUTAM",
+            "nclt_cases": 0,
+            "critical_sections": [],
+            "nclt_risk": "LOW",
+            "details": []
+        },
+        {
+            "director": "CHIRAG NEMCHAND GADA",
+            "nclt_cases": 0,
+            "critical_sections": [],
+            "nclt_risk": "LOW",
+            "details": []
+        }
+    ]
+}

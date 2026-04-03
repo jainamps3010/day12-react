@@ -1,0 +1,88 @@
+{
+    "company_name": "NEXCRED SOLUTIONS PRIVATE LIMITED",
+    "screening_date": "2026-03-28",
+    "screened_by": "Nexcred Solutions",
+    "overall_risk": "LOW",
+    "directors": [
+        {
+            "name": "PIYUSHKUMAR VASANTLAL SHAH",
+            "din": "07673778",
+            "status": "FOUND",
+            "companies": [
+                {
+                    "name": "AKANA INFRACOM PRIVATE LIMITED",
+                    "cin": "U68200GJ2023PTC138786",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "JAMP MEDIA HOUSE (OPC) PRIVATE LIMITED",
+                    "cin": "U22300GJ2020OPC117073",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "DV DIAMOND PRIVATE LIMITED",
+                    "cin": "U51909GJ2017PTC095703",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "SANATANI IDEAL TAG AGRO FOUNDATION",
+                    "cin": "U85500GJ2023NPL141228",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "NEXCRED SOLUTIONS PRIVATE LIMITED",
+                    "cin": "U74909GJ2025PTC169476",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "SASAN SALES AND SERVICE LIMITED LIABILITY PARTNERSHIP",
+                    "cin": "AAL-2381",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                }
+            ],
+            "disqualified": false,
+            "red_flags": [],
+            "eligibility_29a": "PRELIMINARY PASS \u2014 No red flags at this stage"
+        },
+        {
+            "name": "JAINAM PIYUSHKUMAR SHAH",
+            "din": "10850118",
+            "status": "FOUND",
+            "companies": [
+                {
+                    "name": "NEXCRED SOLUTIONS PRIVATE LIMITED",
+                    "cin": "U74909GJ2025PTC169476",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "SANATANI IDEAL TAG AGRO FOUNDATION",
+                    "cin": "U85500GJ2023NPL141228",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "DV DIAMOND PRIVATE LIMITED",
+                    "cin": "U51909GJ2017PTC095703",
+                    "status": "ATIVE",
+                    "is_defaulting": false
+                },
+                {
+                    "name": "SASAN SALES AND SERVICE LIMITED LIABILITY PARTNERSHIP",
+                    "cin": "AAL-2381",
+                    "status": "ACTIVE",
+                    "is_defaulting": false
+                }
+            ],
+            "disqualified": false,
+            "red_flags": [],
+            "eligibility_29a": "PRELIMINARY PASS \u2014 No red flags at this stage"
+        }
+    ]
+}

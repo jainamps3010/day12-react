@@ -1,0 +1,55 @@
+{
+    "company_name": "RUBY CABLES LIMITED",
+    "screening_date": "2026-03-27",
+    "screened_by": "Nexcred Solutions",
+    "overall_risk": "HIGH",
+    "directors": [
+        {
+            "name": "Chirag Akshaykumar Doshi",
+            "din": "01851703",
+            "status": "FOUND",
+            "companies": [
+                {
+                    "name": "RUBY CABLES LIMITED",
+                    "cin": "U31109GJ1996PLC031359",
+                    "status": "DISSOLVED",
+                    "is_defaulting": true
+                }
+            ],
+            "disqualified": false,
+            "red_flags": [
+                "Associated with Strike Off or Liquidated companies"
+            ],
+            "eligibility_29a": "INELIGIBLE \u2014 RED FLAG FOUND"
+        },
+        {
+            "name": "Akshaykumar Doshi",
+            "din": "01489637",
+            "status": "FOUND",
+            "companies": [
+                {
+                    "name": "RUBY CABLES LIMITED",
+                    "cin": "U31109GJ1996PLC031359",
+                    "status": "DISSOLVED",
+                    "is_defaulting": true
+                }
+            ],
+            "disqualified": false,
+            "red_flags": [
+                "Associated with Strike Off or Liquidated companies"
+            ],
+            "eligibility_29a": "INELIGIBLE \u2014 RED FLAG FOUND"
+        },
+        {
+            "name": "MAYURI DOSHI",
+            "din": "NOT FOUND",
+            "status": "UNABLE TO VERIFY",
+            "companies": [],
+            "disqualified": "UNKNOWN",
+            "red_flags": [
+                "Director not found on MCA"
+            ],
+            "eligibility_29a": "REQUIRES MANUAL VERIFICATION"
+        }
+    ]
+}
